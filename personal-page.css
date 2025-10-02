@@ -1,0 +1,98 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Menu */
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+    background: #ff6f61;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+ul li a:hover {
+    background: #ffcc70;
+    color: #333;
+}
+
+/* Section Styling */
+section {
+    padding: 60px;
+    text-align: center;
+}
+
+section:nth-child(even) {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    margin: 20px;
+}
+
+/* Headings */
+h1, h2 {
+    color: #ff6f61;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Portfolio */
+img, video {
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+img:hover, video:hover {
+    transform: scale(1.05);
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+th, td {
+    padding: 15px;
+    border: 2px solid #ff6f61;
+    text-align: center;
+}
+
+th {
+    background: #ff6f61;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #ffe0d6;
+}
+
+/* Contact Section */
+#contact p {
+    font-size: 18px;
+    background: #ffcc70;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    margin: 10px;
+}
